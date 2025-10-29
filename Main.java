@@ -5,22 +5,7 @@ public class Main {
         BankService bank = new BankService();
         Scanner sc = new Scanner(System.in);
         int choice;
-        try (Scanner scanner = new Scanner(System.in)) {
-            int number = 0;
-
-            while (true) {
-                System.out.print("Enter a number (must be 10): ");
-                number = scanner.nextInt();
-
-                if (number == 10) {
-                    System.out.println("✅ Correct! You entered 10.");
-                    break;
-                } else {
-                    System.out.println("❌ Invalid! Please enter 10 again.");
-                }
-            }
-        }
-
+        
         do {
             System.out.println("\n--- BANK MENU ---");
             System.out.println("1. Create Account");
